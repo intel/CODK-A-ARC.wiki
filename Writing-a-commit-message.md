@@ -14,15 +14,15 @@ Additionally:
 
 Some examples of bad commit messages (Using a fictional I2C library as an example):
 
-    I2C library fixes
+ `I2C library fixes`
 
-    update README
+ `update README`
 
-    LIBRARY UPDATE COMMIT
+ `LIBRARY UPDATE COMMIT`
 
-    fix for bug #334
+ `fix for bug #334`
 
-    various fixes for I2C library
+ `various fixes for I2C library`
 
 Some examples of good commit messages (Using the same fictional I2C library):
 
