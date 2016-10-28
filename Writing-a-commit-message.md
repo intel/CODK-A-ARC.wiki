@@ -33,8 +33,3 @@ Additionally:
  `Upgrade I2C library version number to 0.5`
 
  `I2C.h: Remove unused value in i2c_controller struct`
-
-
-
-
-
